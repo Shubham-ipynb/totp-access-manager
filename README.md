@@ -117,6 +117,26 @@ Google OAuth against the company domain; unknown accounts land in the pending qu
 **Scale in production:** 32 users, 6 roles, secrets grouped across cloud, workspace, marketplace and
 finance platforms.
 
+## More of the interface
+
+**Account**
+
+**Admin  Access**
+
+**Audit trail**
+
+**Client cases**
+
+**Admin  Groups**
+
+**Admin  Holidays**
+
+**Admin  Import**
+
+**Settings**
+
+**Unmatched payslips**
+
 ---
 
 *Design write-up only. No source code, seeds, credentials, employer data or client data are published
