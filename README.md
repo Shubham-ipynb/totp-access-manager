@@ -74,17 +74,17 @@ serialised at all.
 
 ## The interface
 
+### Operator view
+Live codes for the secrets this role is entitled to, pinned favourites first, grouped by platform,
+with the countdown on the current 30-second window.
+
+![Operator view](docs/user.png)
+
 ### Admin console
 Enrol a secret, assign it to a platform group, and choose which roles may ever see it. The secret
 field accepts Base32 and is never rendered back.
 
 ![Admin console](docs/admin.png)
-
-### Operator view
-Live codes for the secrets this role is entitled to, grouped by platform, with the time remaining in
-the current window.
-
-![Operator view](docs/user.png)
 
 ### Audit log
 Every enrolment, reveal, role grant and failed sign-in, searchable.
